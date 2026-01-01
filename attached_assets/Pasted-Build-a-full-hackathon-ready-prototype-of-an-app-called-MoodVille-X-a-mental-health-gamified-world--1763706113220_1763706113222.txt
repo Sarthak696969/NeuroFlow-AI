@@ -1,0 +1,342 @@
+Build a full hackathon-ready prototype of an app called MoodVille X, a mental-health gamified world combined with an AI therapist companion. The app should be a blend of emotional wellness + city-building game + AI-powered therapy support.
+
+Include ALL the following features:
+
+
+---
+
+🌈 1. Mood Input System
+
+Create a 5-second daily mood check-in with emojis or sliders.
+Each mood gives specific resources:
+
+Happy → Sunlight
+
+Calm → Water
+
+Stressed → Stone
+
+Sad → Rain
+
+Excited → Energy
+
+
+Show:
+
+Mood selector UI
+
+Resource generation animation
+
+Daily mood streak pop-up
+
+
+
+---
+
+🏙 2. Emotion-Based City Builder (“MoodVille”)
+
+Design a virtual city that evolves based on the user’s emotions.
+
+Examples:
+
+Calm → lakes, gardens
+
+Happy → farms, flowers
+
+Stressed → mountains, rocks
+
+Sad → rainforests, glowing trees
+
+Excited → power stations, lively zones
+
+
+Include:
+
+City map view
+
+Resource counters
+
+Building upgrade flow
+
+Unlockable special zones
+
+Level-up animations
+
+
+
+---
+
+🎯 3. Daily Quests
+
+Add easy mental-health–driven quests such as:
+
+“Take 3 deep breaths → +20 Water”
+
+“Write 1 gratitude → +15 Sunlight”
+
+“Walk 200 steps → +30 Leaves”
+
+“No phone for 10 mins → +25 Wind Energy”
+
+
+Include:
+
+Quest list
+
+Daily refresh timer
+
+Reward animations
+
+
+
+---
+
+🔥 4. Streak Rewards System
+
+Add streak mechanics:
+
+Day 3: glowing trees
+
+Day 5: waterfalls
+
+Day 7: floating island
+
+Day 14: Mood Tower
+
+
+Provide:
+
+Streak tracker
+
+Reward preview
+
+Celebration screen
+
+
+
+---
+
+👥 5. Social Interaction
+
+Include a simple social layer:
+
+Visit friends’ MoodVille
+
+React using emojis
+
+Send small gifts (resources)
+
+Leaderboard for city growth
+
+
+Prototype must show:
+
+Friends list
+
+Visit button
+
+Social feed UI
+
+
+
+---
+
+🧠 6. Mental Health AI Chatbot (Therapist Companion)
+
+Create an AI-powered mental health companion named Moodi.
+
+Moodi should:
+
+Talk like a calm therapist
+
+Provide emotional support
+
+Provide CBT-style mini conversations
+
+Suggest activities when user is stressed
+
+Convert user concerns into actionable insights
+
+Recommend breathing or grounding techniques
+
+
+Show:
+
+Chat interface
+
+Suggested responses
+
+Mood-based AI suggestions
+
+“Talk to Moodi” button on home screen
+
+
+
+---
+
+🌬 7. Calm Down Sessions
+
+Include guided calm-down modules:
+
+Breathing exercises
+
+1-minute grounding practice
+
+Visual calming animations
+
+Short focus resets
+
+
+Prototype should include:
+
+Session start screen
+
+Breathing animation
+
+Timer
+
+Reward generation after completion
+
+
+
+---
+
+🎤 8. Voice Therapy
+
+Add a “Voice Therapy” tool where users can:
+
+Speak out their stress
+
+AI analyzes tone & words
+
+Provides calming feedback
+
+Converts emotional load into resources (e.g., Water, Sunlight)
+
+
+Prototype must show:
+
+Voice recording button
+
+Feedback summary
+
+Resource reward screen
+
+
+
+---
+
+📊 9. Progress Tracking Dashboard
+
+Add a powerful analytics dashboard showing:
+
+Mood trends over days/weeks
+
+Emotional cycle patterns
+
+Resource generation summary
+
+City growth timeline
+
+AI insights like “You’re more calm in evenings”
+
+Visual graphs
+
+
+UI should include:
+
+Line charts
+
+Pie charts
+
+City evolution timeline
+
+Weekly wellness score
+
+
+
+---
+
+🎮 10. Game-Like Progression
+
+Add:
+
+Levels for user
+
+Zones unlocked
+
+Building upgrades
+
+Achievements (e.g., “Calm Master”, “Consistency Hero”)
+
+
+Complete with:
+
+Achievement badges
+
+Unlock animations
+
+
+
+---
+
+📱 11. Overall UI Style
+
+Theme should be:
+
+Soft pastel colors
+
+Friendly animations
+
+Cozy, warm, calming
+
+Game-like elements (XP, rewards, badges)
+
+Smooth transitions
+
+
+Screens to generate:
+
+Splash screen
+
+Login
+
+Home dashboard
+
+Mood input screen
+
+City builder
+
+Daily quests
+
+Streak rewards
+
+AI therapist chat
+
+Calm sessions
+
+Voice therapy
+
+Analytics dashboard
+
+Settings
+
+
+
+---
+
+Build the prototype so that it feels:
+
+Habit-forming
+
+Rewarding
+
+Emotionally comforting
+
+Visually fun
+
+Engaging like a game
+
+Useful like a therapy tool
+
+Meaningful in real life
